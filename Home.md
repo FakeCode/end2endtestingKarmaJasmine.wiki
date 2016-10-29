@@ -13,4 +13,4 @@ npm install --save-dev jasmine karma kamar-jasmine karma-firefox-launcher grunt-
 * protractor is library that allow to interact web browser for angular application
 * npm install --save-dev protractor webdriver-manager angular-dev-server
 * node node_modules\webdriver-manager\bin\webdriver-manager update //to make sure webdriver manager is upto date
-* node node_modules\webdriver-manager\bin\webdriver-manager start//to make sure webdriver manager is upto date
+* node node_modules\webdriver-manager\bin\webdriver-manager start//start webserver
