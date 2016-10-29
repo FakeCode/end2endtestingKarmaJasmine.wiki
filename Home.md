@@ -16,3 +16,8 @@ npm install --save-dev jasmine karma kamar-jasmine karma-firefox-launcher grunt-
 * node node_modules\webdriver-manager\bin\webdriver-manager start//start webserver
 //note: to start server, java need to be install; to run selenium-server-standalone-2.53.1.jar 
 //may need to downgrade firefox version to 47.0.1
+
+##once everything done run listed below command separate windows:
+* node node_modules\webdriver-manager\bin\webdriver-manager start //start webdriver
+* node node_modules\angular-dev-server start
+* node node_modules\protractor\bin\protractor protractor.confg.js //execute end2end angular test
