@@ -15,3 +15,4 @@ npm install --save-dev jasmine karma kamar-jasmine karma-firefox-launcher grunt-
 * node node_modules\webdriver-manager\bin\webdriver-manager update //to make sure webdriver manager is upto date
 * node node_modules\webdriver-manager\bin\webdriver-manager start//start webserver
 //note: to start server, java need to be install; to run selenium-server-standalone-2.53.1.jar 
+//may need to downgrade firefox version to 47.0.1
