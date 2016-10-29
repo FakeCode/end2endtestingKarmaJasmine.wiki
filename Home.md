@@ -1,8 +1,16 @@
 # Welcome to the End to End testing with Karma and Jasmine wiki!
 ## Jasmine: test framework
-## Karma: test runner.. run unit test in all browser
-## Grunt: task runner .. easy to maintain and configure for more task
+## Karma: test runner
+.. run unit test in all browser
+## Grunt: task runner 
+.. easy to maintain and configure for more task
 
 ## Install dependent module
-### npm install --save-dev jasmine karma kamar-jasmine karma-firefox-launcher grunt-cli grunt-karma
+npm install --save-dev jasmine karma kamar-jasmine karma-firefox-launcher grunt-cli grunt-karma
 
+##Configure Protractor and Web driver
+Web driver will be driving web browser
+protractor is library that allow to interact web browser for angular application
+npm install --save-dev protractor webdriver-manager angular-dev-server
+node node_modules\webdriver-manager\bin\webdriver-manager update //to make sure webdriver manager is upto date
+node node_modules\webdriver-manager\bin\webdriver-manager start//to make sure webdriver manager is upto date
